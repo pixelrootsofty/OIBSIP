@@ -10,17 +10,13 @@ The projects focus on creating responsive, interactive, and visually appealing w
 - **Task 1:** Landing Page – A responsive homepage with navigation and modern design.  
 - **Task 2:** Portfolio Website – Personal portfolio to showcase skills and projects.  
 - **Task 3:** Temperature Converter Website – Convert temperatures between Celsius, Fahrenheit, and Kelvin.  
-- **Task 4:** Calculator – A basic web-based calculator with interactive UI.  
- 
 
 ---
 
 ## 🛠️ Technologies Used  
-- **Frontend:** HTML5, CSS3, JavaScript  
-- **Frameworks/Libraries:** Bootstrap / React (if used)  
-- **Design Tools:** Figma, Canva (if applicable)  
+- **Frontend:** HTML5, CSS3, JavaScript   
 - **Version Control:** Git & GitHub  
-
+- **Developed and tested code using:** Visual Studio Code
 ---
 
 ## 🎯 Internship Goals
@@ -35,4 +31,4 @@ The projects focus on creating responsive, interactive, and visually appealing w
 
 - **Name**: Natasha Singh
 - **Email**: natashasinghofficial28@gmail.com
-- **LinkedIn**: www.linkedin.com/in/natasha-singh-5b976a334
+- **LinkedIn**: www.linkedin.com/in/natasha-singh-it28
